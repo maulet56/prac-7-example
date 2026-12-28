@@ -5,7 +5,7 @@ class Animal:
         self._age = age
 
     def is_adult(self):
-        pass
+        return self._age >= 3
 
     def __str__(self):
         return f"{self._name} ({self._species}, {self._age})"
